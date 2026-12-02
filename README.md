@@ -1,3 +1,6 @@
 # Advent of Code Solutions
 
-This repository contains my solutions to the yearly advent of code at [https://adventofcode.com].
+My solutions to [advent of code](https://adventofcode.com).
+
+Disclaimer: all code is artisanally hand-written without the assistance of AI.
+(Purely BrainGPT.)
