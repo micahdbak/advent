@@ -1,2 +1,2 @@
 out: main.cpp
-	c++ --std=c++17 main.cpp -o out
+	c++ --std=c++17 -Wall -Wextra -Wpedantic -Wshadow main.cpp -o out
